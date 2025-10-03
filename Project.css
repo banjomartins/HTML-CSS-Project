@@ -1,0 +1,40 @@
+.hero {
+            background: url('https://sxcontent9668.azureedge.us/cms-assets/assets/make_life_multiplanetary_desktop_3fa7cff73c.jpg') no-repeat center center;
+            background-size: cover;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+            font-size: 2rem;
+            font-weight: bold;
+        }
+.navbar-custom {
+            position: absolute;
+            width: 100%;
+            top: 0;
+            left: 0;
+            background: transparent !important;
+            z-index: 1000;
+        }
+        
+.navbar-brand {
+            color: black;
+            font-weight: bold;
+
+
+        }
+.nav-link {
+            color: white !important;
+            font-weight: bold;
+        }
+        
+.nav-link:hover {
+            color: #f8f9fa !important;
+        }
+        
+.section-img {
+            width: 100%;
+            height: auto;
+        }
